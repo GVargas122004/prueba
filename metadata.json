@@ -1,0 +1,9 @@
+
+{
+  "name": "Flow Voley - Landing Page",
+  "description": "Una landing page de alto rendimiento para Flow Voley, especializada en equipamiento deportivo y clases de voleibol profesionales con integración de IA para motivación deportiva.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
